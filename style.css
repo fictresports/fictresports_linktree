@@ -1,0 +1,32 @@
+:root{
+  --bg1:#6f2bd6;
+  --bg2:#5a0078;
+  --card:#f7fbf9;
+  --accent:#ff00ff;
+  --text:#061526;
+  --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Poppins',system-ui,Arial;background:linear-gradient(180deg,var(--bg1),var(--bg2));-webkit-font-smoothing:antialiased;color:var(--card)}
+.container{width:100%;max-width:680px;margin:48px auto;padding:28px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.02));box-shadow:0 20px 50px rgba(12,8,30,0.5);text-align:center}
+.header{display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:20px}
+.logo-circle{width:110px;height:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 30%, rgba(255,255,255,0.06), transparent), #1b002f;box-shadow:0 8px 30px rgba(0,0,0,0.4);position:relative;overflow:hidden}
+.logo-circle::after{content:'';position:absolute;inset:0;border-radius:50%;box-shadow:0 0 40px 8px rgba(255,0,255,0.06);pointer-events:none}
+.logo-img{width:62%;height:62%;object-fit:contain;display:block}
+.brand-title{margin:0;font-size:20px;font-weight:700;color:var(--card);letter-spacing:0.4px}
+.spotlight{margin:0;color:rgba(255,255,255,0.85);font-size:13px}
+.links{display:grid;grid-template-columns:1fr;gap:14px;padding:6px 0;margin-top:6px}
+.link-card{display:flex;align-items:center;gap:14px;background:var(--card);color:var(--text);padding:12px 16px;border-radius:18px;cursor:pointer;border:none;transition:transform .14s ease,box-shadow .14s ease;box-shadow:0 8px 18px rgba(2,6,12,0.12)}
+.link-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(6,8,20,0.18)}
+.link-left{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#fff,#f0f8f0);display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden}
+.link-left .mini{width:40px;height:40px;object-fit:contain}
+.link-body{text-align:left;flex:1}
+.link-title{font-weight:700;font-size:15px;color:#06202b}
+.link-sub{margin-top:6px;font-size:12px;color:rgba(6,32,43,0.6)}
+.primary{background:linear-gradient(90deg,var(--accent),#b300b3);color:white;box-shadow:0 12px 40px rgba(179,0,179,0.14)}
+.primary .link-left{background:rgba(255,255,255,0.12)}
+.footer{margin-top:18px;color:rgba(255,255,255,0.6);font-size:12px}
+@media (min-width:640px){
+  .links{grid-template-columns:1fr 1fr}
+  .container{padding:34px}
+}
